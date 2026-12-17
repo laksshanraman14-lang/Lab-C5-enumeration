@@ -1,8 +1,8 @@
 # Chapter 5 - Enumeration
 
 **Course:** IKB21403 - Vulnerability Analysis  
-**Student:** [Add your name]  
-**Class:** [Add your class]  
+**Student:** [LAKSSHAN A/L RAMAN]  
+**Class:** [L01-B02]  
 **Submission:** Chapter 5 - Enumeration
 
 This repository contains a technical report and screenshot evidence for ten selected enumeration challenges using a Kali attacker VM and a Metasploitable 2 victim VM.
